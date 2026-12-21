@@ -28,7 +28,7 @@ The input data should be stored locally in:
 data/raw/filtered_feature_bc_matrix/
 ```
 ## QC parameters
-
+```
 TEXT
 复制
 min.cells = 3
@@ -36,9 +36,9 @@ min.features = 200
 nFeature_RNA > 200
 nFeature_RNA < 6000
 percent.mt < 15
-
+```
 ## Dimensional reduction and clustering parameters
-
+```
 TEXT
 复制
 Variable genes = 3000
@@ -51,9 +51,12 @@ TEXT
 only.pos = TRUE
 min.pct = 0.25
 logfc.threshold = 0.25
+```
 ## Notes
+```
 These parameters should be adjusted according to species, tissue source, sequencing depth and biological question.
 
 For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
+```
